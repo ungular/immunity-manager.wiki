@@ -1,1 +1,1 @@
-Welcome to the immunity-manager wiki!
+A mobile application developed with Ionic Framework.
